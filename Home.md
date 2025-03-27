@@ -1,4 +1,4 @@
-# DSA3101 Project Wiki
+# DSA3101 Group 7 Project Wiki
 ## Project Overview 
 Environmental, Social and Governance (ESG) factors have become central to corporate strategy, investor decision-making and regulatory compliance. With the rising demand for transparency and accountability in sustainability, companies are increasingly required to publish detailed ESG reports. However, the manual extraction and analysis of ESG data remains labor-intensive and error-prone, particularly because these reports are often inconsistently structured. This results in a bottleneck for businesses trying to meet stakeholder demands. 
 Our project thus aims to automate the extraction of ESG data using Natural Language Processing. By streamlining the extraction process, we aim to validate and interpret the data, transforming it into valuable insights. Our business goal is to provide an impact dashboard for stakeholders to visualize overall ESG trends and predict the financial impact of ESG performance on companies. This enables businesses to benchmark performance efficiently and deliver actionable insights.
