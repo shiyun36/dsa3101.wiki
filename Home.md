@@ -95,7 +95,10 @@ Overall Findings:
 ### 8. How can we present ESG performance insights in a clear and actionable way? 
 We propose a two-section dashboard:
 1. Executive Summary: A high-level glance of ESG scores and metrics, allowing users to filter the year or region.
+![image](https://github.com/user-attachments/assets/42f0a669-ad2a-4ac2-b05b-5aa64bbb93b1)
+
 2. Company-Specific Details: A deep dive into the analysis of an individual company’s performance over time.
+![image](https://github.com/user-attachments/assets/b0fe8bc5-b9dd-412c-8677-80fa432dba2b)
 
 The dashboard includes:
 - Clear Navigation: Tabs for industry, country, and trend analysis.
