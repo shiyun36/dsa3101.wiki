@@ -9,18 +9,18 @@ By automating ESG analysis through NLP and AI, we aim to extract structured data
 ## Key Questions
 ### 1. How can we develop an effective NLP algorithm to extract ESG information from unstructured reports?
 Methodology:
-Download ESG reports of companies of varying size and geographical locations to diversify data sources
-Used OCR Scraper to extract images from PDF reports
-Trained and fine-tuned a classification model to classify the text chunks saved into individual E,S,G categories. Extracted them using NER and scored them based on evaluation frameworks. However, we realised this was not feasible.
-Used RAG to extract metrics and values from the categorized texts as context for LLM to compute the score for each ESG metric. 
+1. Download ESG reports of companies of varying size and geographical locations to diversify data sources
+2. Used OCR Scraper to extract images from PDF reports
+3. Trained and fine-tuned a classification model to classify the text chunks saved into individual E,S,G categories. Extracted them using NER and scored them based on evaluation frameworks. However, we realised this was not feasible.
+4. Used RAG to extract metrics and values from the categorized texts as context for LLM to compute the score for each ESG metric. 
 
 
 ### 2. How can we ensure the accuracy and reliability of the extracted ESG information?
 To ensure the accuracy of extracted ESG data, we perform hallucination checks to mitigate common LLM errors. To enhance reliability, we use a Human-In-The-Loop (HITL) system, combining AI's efficiency with human oversight to address varying ESG reporting styles across industries and regions.
 In this system, AI extracts data and generates scores based on predefined models, which are then reviewed by analysts to correct errors and refine outputs. Key features include:
-User Interface: Intuitive front-end for efficient review of AI-generated ESG insights.
-Confidence Scores: Highlights low-confidence data to focus analyst attention.
-Continuous Feedback: Analyst corrections are fed back into the model for ongoing improvement.
+- User Interface: Intuitive front-end for efficient review of AI-generated ESG insights.
+- Confidence Scores: Highlights low-confidence data to focus analyst attention.
+- Continuous Feedback: Analyst corrections are fed back into the model for ongoing improvement.
 This hybrid approach ensures accurate ESG reporting, enhancing stakeholder trust in our algorithm.
 
 
