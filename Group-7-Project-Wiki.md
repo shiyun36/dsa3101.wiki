@@ -1,6 +1,5 @@
-# Project Wiki
-### By Group 7
-Project Overview 
+# DSA3101 Project Wiki
+## Project Overview 
 Environmental, Social and Governance (ESG) factors have become central to corporate strategy, investor decision-making and regulatory compliance. With the rising demand for transparency and accountability in sustainability, companies are increasingly required to publish detailed ESG reports. However, the manual extraction and analysis of ESG data remains labor-intensive and error-prone, particularly because these reports are often inconsistently structured. This results in a bottleneck for businesses trying to meet stakeholder demands. 
 Our project thus aims to automate the extraction of ESG data using Natural Language Processing. By streamlining the extraction process, we aim to validate and interpret the data, transforming it into valuable insights. Our business goal is to provide an impact dashboard for stakeholders to visualize overall ESG trends and predict the financial impact of ESG performance on companies. This enables businesses to benchmark performance efficiently and deliver actionable insights.
 The core challenge lies in the variation of ESG reporting formats. Companies use different frameworks, leading to non-standardized data that is difficult to compare across industries. This inefficiency hinders stakeholders’ ability to assess risks, identify trends, or make data-driven decisions. Moreover, the lack of standardization complicates cross-company comparisons.
@@ -48,59 +47,66 @@ This approach ensures speed, scalability, and reliability for ESG data extractio
 
 ### 6. How can we evaluate ESG performance using the structured data obtained from the algorithm? 
 SGX ESG Framework:
-Total Metrics: 23
-Environment: 4 metrics
-Social: 11 metrics
-Governance: 8 metrics
+- Total Metrics: 23
+- Environment: 4 metrics
+- Social: 11 metrics
+- Governance: 8 metrics
+
 Standardization:
-Metrics standardized to a score between 0 and 1
-Scoring based on data type and industry benchmarks
+- Metrics standardized to a score between 0 and 1
+- Scoring based on data type and industry benchmarks
+
 Weightage:
-Equal weightage (33%) applied to each ESG category
-Final ESG Score: Derived out of 10
+- Equal weightage (33%) applied to each ESG category
+- Final ESG Score: Derived out of 10
+
 Key Insights:
-Standardized ESG score provides a clear, quantifiable measure of a company’s ESG performance
-Facilitates easy comparison across industries
-Business Impact & Actionable Recommendations:
+- Standardized ESG score provides a clear, quantifiable measure of a company’s ESG performance
+- Facilitates easy comparison across industries
+
+Business Impact & Actionable Recommendations: 
 Companies can integrate ESG performance into KPIs, track progress, and identify areas for improvement. To improve, businesses should:
-Leverage ESG Scores:
-Benchmark against industry peers
-Set measurable sustainability goals
-Improve Reporting Transparency:
-Enhance data collection for accurate, meaningful ESG scores
+1. Leverage ESG Scores:
+    - Benchmark against industry peers  
+    - Set measurable sustainability goals
+
+2. Improve Reporting Transparency:
+    - Enhance data collection for accurate, meaningful ESG scores
 
 
 ### 7. What are key trends in ESG performance within the selected industry?
 We analysed the ESG performance of companies in the financial and healthcare industries within Singapore. 
 
- Financial Industry (Banks):
-ESG score: ~7/10
-Governance: Strong (3.05/3.33) – Excellent corporate governance and board diversity
-Environmental: Poor (1.86/3.33) – Conservative approach to reducing emissions
+Financial Industry (Banks):
+- ESG score: ~7/10
+- Governance: Strong (3.05/3.33) – Excellent corporate governance and board diversity
+- Environmental: Poor (1.86/3.33) – Conservative approach to reducing emissions
+
 Healthcare Industry (Private Companies):
-ESG score: ~6.4/10
-Governance:  Strong (2.5/3.33)
-Social: Poor (1.71/3.33) – High turnover rates, disproportionate employee gender ratios
+- ESG score: ~6.4/10
+- Governance:  Strong (2.5/3.33)
+- Social: Poor (1.71/3.33) – High turnover rates, disproportionate employee gender ratios
+
 Overall Findings:
-Strong governance across both sectors
-Significant improvements needed in environmental and social ESG factors
+- Strong governance across both sectors
+- Significant improvements needed in environmental and social ESG factors
 
 
-8. How can we present ESG performance insights in a clear and actionable way? 
+### 8. How can we present ESG performance insights in a clear and actionable way? 
 We propose a two-section dashboard:
-Executive Summary: A high-level glance of ESG scores and metrics, allowing users to filter the year or region.
-
-Company-Specific Details: A deep dive into the analysis of an individual company’s performance over time.
+1. Executive Summary: A high-level glance of ESG scores and metrics, allowing users to filter the year or region.
+2. Company-Specific Details: A deep dive into the analysis of an individual company’s performance over time.
 
 The dashboard includes:
-Clear Navigation: Tabs for industry, country, and trend analysis.
-Interactive Filters: Let users select industries, regions, and ESG factors.
-Color Coding: Green/red for strong/weak ESG performance.
+- Clear Navigation: Tabs for industry, country, and trend analysis.
+- Interactive Filters: Let users select industries, regions, and ESG factors.
+- Color Coding: Green/red for strong/weak ESG performance.
+
 Visualization methods used include:
-Heatmaps and Ranking Tables: Highlight top and bottom performers.
-Time-Series Line Charts: Track ESG trends.
-Benchmark Comparisons: Contextualize peer performance.
-Regression Plots: Link ESG scores to financial metrics.
+- Heatmaps and Ranking Tables: Highlight top and bottom performers.
+- Time-Series Line Charts: Track ESG trends.
+- Benchmark Comparisons: Contextualize peer performance.
+- Regression Plots: Link ESG scores to financial metrics.
 This approach ensures the dashboard meets the needs of diverse stakeholders, including investors, consumers, regulators, and internal corporate sustainability teams, offering both an overview and detailed insights into ESG performance.
 
 
@@ -119,23 +125,23 @@ Separately, Recursive Feature Elimination (RFE) helps identify the most influent
 ## Insights and Business Impact
 Our platform provides insights into company ESG performance, helping businesses align with global sustainability goals, mitigate risks, and unlock competitive advantages. It guides investors by comparing ESG data across companies and countries to minimize greenwashing.
 Key findings from our project include:
-Poor ESG performance increases financial and operational risks, as lower ESG scores correlate with lower ROA, suggesting inefficient asset use. Companies with low ESG scores should reassess their asset utilization strategies to improve ESG compliance and reduce operational risks.
-Anti-corruption training, particularly in the banking sector, can improve ESG scores, reducing risks, enhancing financial performance and long-term sustainability.
+- Poor ESG performance increases financial and operational risks, as lower ESG scores correlate with lower ROA, suggesting inefficient asset use. Companies with low ESG scores should reassess their asset utilization strategies to improve ESG compliance and reduce operational risks.
+- Anti-corruption training, particularly in the banking sector, can improve ESG scores, reducing risks, enhancing financial performance and long-term sustainability.
 We conclude that investing in ESG is a competitive advantage, driving financial resilience, consumer trust, and investor confidence. Early ESG adoption can reduce legal risks and secure better market positioning. ESG influences all aspects of business performance, from revenue growth and risk management to employee retention and brand reputation.
 
 
 ## Recommendations
 To enhance the accuracy and scalability of our ESG impact analysis, we propose the following actionable improvements:
-Expand ESG Metrics & Frameworks: Integrate additional frameworks like GRI other than SGX and include metrics such as financial risk exposure, climate risk, racial demographics, and employee well-being for a more comprehensive evaluation.
-Incorporate Third-Party & Alternative Data Sources: Integrate external validation points like news sentiment analysis, social media and regulatory filings to reduce bias and provide a holistic ESG risk assessment.
-Enhance Model Complexity & Automation: Use other machine learning methods like gradient boosting rather than linear models to capture nonlinear ESG-financial relationships and to improve predictions. Automate ESG score generation using LLMs models to reduce manual effort.
-Refine ESG Scoring Criteria: Regularly assess and optimize scoring methodologies to align with evolving ESG trends and benchmark against established agencies (e.g., MSCI, Sustainalytics) for enhanced credibility.
+- Expand ESG Metrics & Frameworks: Integrate additional frameworks like GRI other than SGX and include metrics such as financial risk exposure, climate risk, racial demographics, and employee well-being for a more comprehensive evaluation.
+- Incorporate Third-Party & Alternative Data Sources: Integrate external validation points like news sentiment analysis, social media and regulatory filings to reduce bias and provide a holistic ESG risk assessment.
+- Enhance Model Complexity & Automation: Use other machine learning methods like gradient boosting rather than linear models to capture nonlinear ESG-financial relationships and to improve predictions. Automate ESG score generation using LLMs models to reduce manual effort.
+- Refine ESG Scoring Criteria: Regularly assess and optimize scoring methodologies to align with evolving ESG trends and benchmark against established agencies (e.g., MSCI, Sustainalytics) for enhanced credibility.
 
 
 ## Conclusion & Next Steps 
 Our project facilitates the automated extraction of ESG data, presenting scores and insights through a comprehensive dashboard while modeling its financial impacts.
 Next Steps:
-Automate ESG report collections with scalability: Develop a robust web-scraping pipeline with the latest reports from many companies, as our current method requires a fixed URL structure.
-Develop an interactive front-end UI: Enables real-time ESG data extraction, retrieval, and on-demand insights.
-Enhance Prompt Engineering: Improves adaptability to accommodate country-specific reporting standards and varying regulatory environments
+- Automate ESG report collections with scalability: Develop a robust web-scraping pipeline with the latest reports from many companies, as our current method requires a fixed URL structure.
+- Develop an interactive front-end UI: Enables real-time ESG data extraction, retrieval, and on-demand insights.
+- Enhance Prompt Engineering: Improves adaptability to accommodate country-specific reporting standards and varying regulatory environments
 These enhancements will establish a more dynamic, scalable, and insightful ESG analysis framework, empowering businesses to make informed, data-driven sustainability decisions.
