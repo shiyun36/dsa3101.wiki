@@ -38,10 +38,10 @@ Initially, we created a generalized JSON for RAG retrieval, incorporating querie
 
 ### 5. How can we ensure the scalability of the ESG data extraction system to handle large volumes of reports from multiple industries? 
 To handle large volumes of ESG data extraction efficiently, we can use cloud-based and distributed computing.
-Cloud Storage: ESG Reports can be stored in AWS S3 which is scalable rather than local machines with storage limits.
-Batch Processing with Apache Spark: Every week, Spark processes data in parallel across multiple worker nodes with distributed computing, making it faster and fault-tolerant.
-Real-Time Processing with Apache Kafka: Kafka can stream-process ESG data as soon as new reports are available if live data is required.
-Local Parallel Processing: For smaller tasks like this project, we can still use multiple CPU cores for batch-processing, though it’s limited by the available hardware.
+1. Cloud Storage: ESG Reports can be stored in AWS S3 which is scalable rather than local machines with storage limits.
+2. Batch Processing with Apache Spark: Every week, Spark processes data in parallel across multiple worker nodes with distributed computing, making it faster and fault-tolerant.
+3. Real-Time Processing with Apache Kafka: Kafka can stream-process ESG data as soon as new reports are available if live data is required.
+4. Local Parallel Processing: For smaller tasks like this project, we can still use multiple CPU cores for batch-processing, though it’s limited by the available hardware.
 This approach ensures speed, scalability, and reliability for ESG data extraction.
 
 
